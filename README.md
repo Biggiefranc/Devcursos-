@@ -1,5 +1,5 @@
 # DevCursos+
-**[Acessar](https://devcursos-s9i4.vercel.app/)**
+**[Acessar](https://devcursos.com.br/)**
 
 Plataforma de aprendizado online focada em tecnologia e desenvolvimento de habilidades práticas.
 
