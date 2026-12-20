@@ -29,3 +29,8 @@ npm run build        # gera o frontend de produção em frontend/dist
 ```
 
 O frontend usa Vite como servidor de desenvolvimento e empacotador de produção. O `vite.config.js` define as páginas HTML de entrada do site. -->
+
+## Development Workflow
+
+The project uses separate branches for development and production.
+Changes are tested in development before being merged into the main branch.
