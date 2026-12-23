@@ -1,7 +1,7 @@
 import { signOut } from "firebase/auth";
 import { auth } from "./firebase/firebase-config";
 import { requisicaoAPI } from "./services/api";
-import { courseCard, escapeHtml } from "./courseCard";
+import { courseCard, escapeHtml } from "./js's/courseCard";
 
 const grid = document.getElementById("savedCourses");
 const status = document.getElementById("savedStatus");
