@@ -1,7 +1,7 @@
 import { signOut } from "firebase/auth";
 import { auth } from "./firebase/firebase-config";
 import { requisicaoAPI } from "./services/api";
-import { courseCard } from "./js's/courseCard";
+import { courseCard } from "./courseCard";
 
 const nameNode = document.getElementById("userName");
 const welcome = document.getElementById("welcomeTitle");

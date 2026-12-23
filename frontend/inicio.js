@@ -1,5 +1,5 @@
 import { API_URL } from "./services/config";
-import { courseCard } from "./js's/courseCard";
+import { courseCard } from "./courseCard";
 
 const searchForm = document.getElementById("searchForm");
 const homeCourses = document.getElementById("homeCourses");
